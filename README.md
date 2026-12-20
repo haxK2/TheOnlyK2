@@ -1,2 +1,2 @@
-- 👋 Hi, I’m @TheOnlyK2
-- 🌱 I’m currently learning programming (C++) and reversing 
+- 👋 Hi, I’m @haxK2
+- 🌱 I’m currently learning programming, systems and reversing
